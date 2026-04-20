@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.navbar {
+  background: black;
+  padding: 10px;
+  text-align: center;
+}
+
+.navbar button {
+  margin: 5px;
+  padding: 8px 12px;
+  color: white;
+  background: gray;
+  border: none;
+  cursor: pointer;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px auto;
+  width: 200px;
+}
+
+.details {
+  border: 1px solid black;
+  padding: 15px;
+  width: 250px;
+  margin: auto;
+}
+
+button {
+  margin-top: 10px;
+}
